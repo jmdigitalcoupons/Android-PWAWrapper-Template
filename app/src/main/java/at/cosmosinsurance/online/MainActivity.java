@@ -1,4 +1,4 @@
-package at.cosmosinsurance.online;
+package com.pwawrapper.template;
 
 import android.Manifest;
 import android.content.Intent;
@@ -16,8 +16,8 @@ import androidx.core.content.ContextCompat;
 import java.util.ArrayList;
 import java.util.List;
 
-import at.cosmosinsurance.online.ui.UIManager;
-import at.cosmosinsurance.online.webview.WebViewHelper;
+import com.pwawrapper.template.ui.UIManager;
+import com.pwawrapper.template.webview.WebViewHelper;
 
 public class MainActivity extends AppCompatActivity {
     // Globals
