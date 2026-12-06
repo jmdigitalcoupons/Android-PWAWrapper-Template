@@ -1,4 +1,3 @@
-
 package com.pwawrapper.template;
 
 import android.Manifest;
@@ -33,7 +32,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         // Setup Theme
-        setTheme(R.style.AppTheme_NoActionBar);
+        setTheme(R.style.Theme_AppTheme);
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.activity_main);
